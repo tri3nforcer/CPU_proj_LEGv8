@@ -1,0 +1,15 @@
+# Vivado generated build and simulation folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+
+# Vivado logs, journals, and temporary files
+*.jou
+*.log
+*.str
+*.zip
+*.bak
